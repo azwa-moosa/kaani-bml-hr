@@ -1,0 +1,8 @@
+# Real staff data never goes in the repository.
+data/
+data-demo/
+.env
+*.xlsx
+!sample/*.xlsx
+*.db
+node_modules/

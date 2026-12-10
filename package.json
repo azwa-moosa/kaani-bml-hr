@@ -1,0 +1,14 @@
+{
+  "name": "kaani-staff-check",
+  "version": "1.0.0",
+  "description": "Cyclone Kaani staff check: focal point calls, staff call list, map and summary for HR",
+  "private": true,
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "demo": "node --disable-warning=ExperimentalWarning server.js --demo",
+    "test": "node --disable-warning=ExperimentalWarning test/checks.js"
+  },
+  "dependencies": {}
+}
